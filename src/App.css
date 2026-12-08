@@ -198,3 +198,8 @@ h1, h2, h3 { font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif; font-wei
 .vid video { width: 100%; aspect-ratio: 3/4; height: auto; max-height: none; object-fit: contain; background: #000; border-radius: 10px 22px 10px 22px; box-shadow: 0 16px 36px #7c4dff44; }
 .vid p { font-size: 1.25rem; min-height: 2.6em; }
 .videos { max-width: 1100px; margin-inline: auto; align-items: stretch; }
+
+.card.withpic { display: flex; align-items: center; gap: 22px; max-width: 700px; }
+.card .byepic { flex: 0 0 auto; display: block; width: 150px; }
+.card .cinfo { flex: 1; min-width: 0; }
+@media (max-width: 560px) { .card.withpic { flex-direction: column; } .card .byepic { width: 120px; } }

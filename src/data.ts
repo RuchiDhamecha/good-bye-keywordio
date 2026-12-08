@@ -56,14 +56,14 @@ const WALL: [string, string][] = [
   ['vishal & commando', 'Vishal & Commando'],
   ['vishal jayesh mask', 'Vishal & Jayesh: Even ghosts have deadlines! 💀'],
   ['jonas and me', 'Me and Jonas'],
-  ['girls', 'Girls gang 💃'],
+  ['girls', '💃'],
   ['yari', 'Yaari'],
 ]
 // used in the memes section (and prathamesh's card), so keep them off the plain memory wall / video list
 const MEME_CLIP = 'prathamesh rahul not leaving any cahnce to tease me'
 const LUNCH_CLIP = 'lunch table fun conversation (video has many people missing)'
 const MEME_IMG ='cows running behind us'
-const isWall = (k: string) => !RESERVED.includes(k) && !personKeys.has(k) && k !== MEME_IMG && k !== 'prathamesh funny'
+const isWall = (k: string) => !RESERVED.includes(k) && !personKeys.has(k) && k !== MEME_IMG && k !== 'prathamesh funny' && k !== 'bye'
 const ordered = WALL.filter(([k]) => images[k])
 const rest = Object.keys(images).filter((k) => isWall(k) && !WALL.some(([w]) => w === k))
 export const photos: { src: string; title: string }[] = [
@@ -89,6 +89,7 @@ export const videos: { title: string; src: string }[] = clipKeys.map((k) => ({
   src: clips[k],
 }))
 
+export const byePhoto: string | undefined = images['bye']
 export const heroPhoto: string | undefined = images['all team'] ?? images['team mask']
 export const imageByKey = (k: string): string | undefined => images[k.toLowerCase()]
 export const photoOf = (p: { name: string; photo?: string }): string | undefined => {
@@ -157,7 +158,7 @@ export const people: Person[] = [
     emoji: '🎢',
     color: '#ff5d5d',
     message:
-"All those laughter sessions, random talks and and pulling each other's legs, we definitely had our share of fun! You can go from being the most talkative person to complete silence, but that's just your signature style. 😂 Going to miss these little moments!"  },
+"You're honestly a different character altogether! Sometimes a nonstop podcast, sometimes complete silence. 😂 Full-on entertainment, and never a dull moment around you. Stay this entertaining but not unpredictable!"  },
   {
     name: 'Sarthak',
     role: 'Teammate',

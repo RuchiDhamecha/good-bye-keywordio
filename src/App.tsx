@@ -7,6 +7,7 @@ import {
   dialogues,
   goodbyeMemes,
   heroPhoto,
+  byePhoto,
   photoOf,
   imageByKey,
   tellOf,
@@ -479,15 +480,18 @@ function Finale() {
         <p>
           I am not saying goodbye. I am just letting go, with a full heart. 💜
         </p>
-        <div className="card">
-          <span className="hand note plain">stay in touch</span>
-          <h3>Ruchi Mahesh Dhamecha</h3>
-          <p className="crole">Frontend Developer</p>
-          <div className="clinks">
-            <a href="https://www.linkedin.com/in/ruchi-dhamecha" target="_blank" rel="noreferrer">💼 LinkedIn</a>
-            <a href="https://www.instagram.com/_ruchidhamecha38_?evlk=cmQ5M2hrYm02eWJz" target="_blank" rel="noreferrer">📷 Instagram</a>
-            <a href="mailto:ruchimaheshdhamecha@gmail.com">✉️ ruchimaheshdhamecha@gmail.com</a>
-            {/* <a href="tel:+918080772838">📞 8080772838</a> */}
+        <div className="card withpic">
+          {byePhoto && <img className="byepic" src={byePhoto} alt="Bye!" />}
+          <div className="cinfo">
+            <span className="hand note plain">stay in touch</span>
+            <h3>Ruchi Mahesh Dhamecha</h3>
+            <p className="crole">Frontend Developer</p>
+            <div className="clinks">
+              <a href="https://www.linkedin.com/in/ruchi-dhamecha" target="_blank" rel="noreferrer">💼 LinkedIn</a>
+              <a href="https://www.instagram.com/_ruchidhamecha38_?evlk=cmQ5M2hrYm02eWJz" target="_blank" rel="noreferrer">📷 Instagram</a>
+              <a href="mailto:ruchimaheshdhamecha@gmail.com">✉️ ruchimaheshdhamecha@gmail.com</a>
+              {/* <a href="tel:+918080772838">📞 8080772838</a> */}
+            </div>
           </div>
         </div>
         <button className="btn big" onClick={launchConfetti}>one last confetti</button>
