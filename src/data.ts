@@ -251,7 +251,7 @@ export const people: Person[] = [
 /** A small personal "one more thing I want to tell you" line per person. */
 const TELL: Record<string, string> = {
   Morten: 'Thank you for building a place where people feel heard. I will always be grateful I got to be part of it.',
-  Jonas: 'It was an honour to learn from you, even from a distance. Thank you for your time and your kindness. Wishing you all the best, always.',
+  Jonas: 'It was an honour to learn from you, even from a distance. Thank you for your time and your kindness.',
   Ashish: 'I never said it enough: your trust in me gave me confidence I did not know I had. It meant more than you know.',
   Anup: 'That first interview still feels like yesterday. I hope you remember that you changed my life with one yes.',
   Prashant: 'I will miss our random chats and your calm answers to everything. You made me feel like my questions mattered.',
@@ -279,7 +279,7 @@ export const dialogues = [
   { text: 'I will check the group chat every morning, even if only to see who got teased today. So please keep the WhatsApp group alive! 😄📱', who: 'Me, from far away' },
   { text: 'Whenever you hear the lunch table laughing, know that I am laughing with you. 🍱', who: 'Me' },
   { text:  'Work friends: the reason Mondays are bearable.',who: 'Fact'},
-  { text: 'Thank you for letting me be silly, scared, wrong and learning, all in front of you. 💜', who: 'Me' },
+  { text: 'The best part of any job is the people you laughed with.', who: 'IDK' },
 ]
 
 export const quotes = [
